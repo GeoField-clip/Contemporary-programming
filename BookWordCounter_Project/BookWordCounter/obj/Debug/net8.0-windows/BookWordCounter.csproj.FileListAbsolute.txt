@@ -1,0 +1,17 @@
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\bin\Debug\net8.0-windows\BookWordCounter.exe
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\bin\Debug\net8.0-windows\BookWordCounter.deps.json
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\bin\Debug\net8.0-windows\BookWordCounter.runtimeconfig.json
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\bin\Debug\net8.0-windows\BookWordCounter.dll
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\bin\Debug\net8.0-windows\BookWordCounter.pdb
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.AssemblyInfoInputs.cache
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.AssemblyInfo.cs
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.csproj.CoreCompileInputs.cache
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.dll
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\refint\BookWordCounter.dll
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.pdb
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.genruntimeconfig.cache
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\ref\BookWordCounter.dll
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWord.67E51A9F.Up2Date
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.MainForm.resources
+C:\Users\georf\Downloads\BookWordCounter_Project\BookWordCounter\obj\Debug\net8.0-windows\BookWordCounter.csproj.GenerateResource.cache
