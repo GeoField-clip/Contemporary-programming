@@ -1,0 +1,149 @@
+@base = http://localhost:5070
+
+###
+GET {{base}}/api/TeamMembers
+
+###
+GET {{base}}/api/TeamMembers/0
+
+###
+GET {{base}}/api/TeamMembers/1
+
+###
+GET {{base}}/api/TeamMembers/999
+
+### Create
+POST {{base}}/api/TeamMembers
+Content-Type: application/json
+
+{
+  "fullName": "Jordan Ellis",
+  "birthdate": "2006-01-15T00:00:00",
+  "collegeProgram": "Computer Information Systems",
+  "yearInProgram": "Junior"
+}
+
+### Update (use a test record ID)
+PUT {{base}}/api/TeamMembers/1
+Content-Type: application/json
+
+{
+  "fullName": "Jordan Ellis",
+  "birthdate": "2006-01-15T00:00:00",
+  "collegeProgram": "Computer Information Systems",
+  "yearInProgram": "Junior"
+}
+
+### Delete (destructive; change ID to a disposable test record)
+DELETE {{base}}/api/TeamMembers/999
+
+###
+GET {{base}}/api/Hobbies
+
+###
+GET {{base}}/api/Hobbies/0
+
+###
+GET {{base}}/api/Hobbies/1
+
+###
+GET {{base}}/api/Hobbies/999
+
+### Create
+POST {{base}}/api/Hobbies
+Content-Type: application/json
+
+{
+  "hobbyName": "Photography",
+  "category": "Creative",
+  "skillLevel": "Beginner",
+  "hoursPerWeek": 4
+}
+
+### Update (use a test record ID)
+PUT {{base}}/api/Hobbies/1
+Content-Type: application/json
+
+{
+  "hobbyName": "Photography",
+  "category": "Creative",
+  "skillLevel": "Beginner",
+  "hoursPerWeek": 4
+}
+
+### Delete (destructive; change ID to a disposable test record)
+DELETE {{base}}/api/Hobbies/999
+
+###
+GET {{base}}/api/BreakfastFoods
+
+###
+GET {{base}}/api/BreakfastFoods/0
+
+###
+GET {{base}}/api/BreakfastFoods/1
+
+###
+GET {{base}}/api/BreakfastFoods/999
+
+### Create
+POST {{base}}/api/BreakfastFoods
+Content-Type: application/json
+
+{
+  "foodName": "Pancakes",
+  "category": "Grain",
+  "calories": 350,
+  "rating": 9
+}
+
+### Update (use a test record ID)
+PUT {{base}}/api/BreakfastFoods/1
+Content-Type: application/json
+
+{
+  "foodName": "Pancakes",
+  "category": "Grain",
+  "calories": 350,
+  "rating": 9
+}
+
+### Delete (destructive; change ID to a disposable test record)
+DELETE {{base}}/api/BreakfastFoods/999
+
+###
+GET {{base}}/api/Movies
+
+###
+GET {{base}}/api/Movies/0
+
+###
+GET {{base}}/api/Movies/1
+
+###
+GET {{base}}/api/Movies/999
+
+### Create
+POST {{base}}/api/Movies
+Content-Type: application/json
+
+{
+  "title": "Interstellar",
+  "genre": "Science Fiction",
+  "releaseYear": 2014,
+  "rating": 10
+}
+
+### Update (use a test record ID)
+PUT {{base}}/api/Movies/1
+Content-Type: application/json
+
+{
+  "title": "Interstellar",
+  "genre": "Science Fiction",
+  "releaseYear": 2014,
+  "rating": 10
+}
+
+### Delete (destructive; change ID to a disposable test record)
+DELETE {{base}}/api/Movies/999
